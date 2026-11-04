@@ -4,8 +4,8 @@
   "compilerOptions": {
       "allowSyntheticDefaultImports": true,
       "esModuleInterop": true,
-      "moduleResolution": "node",
-      "module": "esnext",
+      "moduleResolution": "nodenext",
+      "module": "nodenext",
       "noImplicitAny": true,
       "outDir": "dist",
       "resolveJsonModule": true,
@@ -20,5 +20,5 @@
   "ts-node": {
       "experimentalSpecifierResolution": "node"
   },
-  "exclude": ["node_modules/**", "./test/**", "./scripts/**", "**/*.test.ts", "**/*.spec.ts", "./dist/**"]
+  "exclude": ["node_modules/**", "./test/**", "./scripts/**", "**/*.test.ts", "**/*.spec.ts", "./dist/**", "vitest.config.ts"]
 }
